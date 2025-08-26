@@ -1,0 +1,419 @@
+/* 
+    Student Name: Dineo Tshapi
+    File Name: styles.css
+    Date: 01/07/2025
+*/
+
+/* ========== RESET & BASE ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  line-height: 1.6;
+  color: #000000;
+  background-color: #fafafa;
+}
+
+/* Headings */
+h1, h2, h3 {
+  font-weight: 600;
+  margin-bottom: 0.5em;
+  text-align: center;
+}
+
+p {
+  margin-bottom: 1em;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: #a93d27;
+}
+
+a:hover {
+  color: rgb(169, 61, 39);
+}
+
+/* Tel-link highlight */
+.tel-link {
+  color: #a93d27;
+  text-decoration: underline;
+}
+
+/* ========== HEADER ========== */
+header {
+  background: #fff;
+  border-bottom: 2px solid #ddd;
+  padding: 1em;
+  text-align: center;
+}
+
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.business-name {
+  font-size: 0.8em;
+  color: rgb(169, 61, 39);
+}
+
+.business-logo {
+  max-width: 120px;
+  margin-top: 0.5em;
+}
+
+/* Navigation */
+.main-nav ul {
+  list-style: none;
+  margin-top: 1em;
+}
+
+.main-nav li {
+  display: inline-block;
+  margin: 0 1em;
+}
+
+.main-nav a {
+  font-weight: 600;
+  color: #333;
+  padding: 0.5em 0;
+}
+
+.main-nav a:hover {
+  border-bottom: 2px solid rgb(169, 61, 39);
+}
+
+/* ========== HERO IMAGE ========== */
+#hero {
+  position: relative;
+  text-align: center;
+  color: #fff;
+}
+
+#hero img {
+  width: 100%;
+  height: auto;
+  border-radius: 0; /* no rounded corners */
+  display: block;
+}
+
+#hero figcaption {
+  font-style: italic;
+  margin-top: 0.5em;
+}
+
+#hero .hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 1em;
+  border-radius: 6px;
+}
+
+/* ========== HIGHLIGHT BOX ========== */
+#highlight {
+  background: linear-gradient(135deg, rgb(169, 61, 39), #b35442);
+  color: #fff;
+  padding: 1.5em;
+  margin: 2em 0; /* spacer above and below */
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* Add spacers above id elements */
+[id] {
+  margin-top: 2em;
+}
+
+/* ========== MAIN CONTENT ========== */
+main {
+  padding: 1.5em;
+}
+
+section {
+  margin-bottom: 2em;
+}
+
+/* ========== PRODUCT LISTS ========== */
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2em; /* space between products */
+}
+
+.product-item img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.product-item figcaption {
+  margin-top: 0.5em;
+  font-size: 0.95em;
+  text-align: center;
+}
+
+/* Bestseller section */
+.bestseller h2 {
+  margin-bottom: 1em;
+  color: rgb(169, 61, 39);
+  text-align: center;
+}
+
+/* ========== ASIDE ========== */
+aside, .style-tip {
+  background: #f4f4f4;
+  padding: 1em;
+  border-left: 4px solid rgb(169, 61, 39);
+  margin-top: 2em;
+  border-radius: 4px;
+}
+
+/* ========== VALUES & FOUNDER GRID ========== */
+.founder-grid {
+  display: grid;
+  gap: 1.5em;
+  align-items: center;
+}
+
+.values-photo img,
+.founder-photo img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* ========== CONTACT PAGE GRID ========== */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2em;
+  margin-top: 1.5em;
+  justify-content: center;
+  text-align: center;
+}
+
+.contact-grid ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-grid li {
+  margin-bottom: 0.5em;
+}
+
+/* Quick Contact Section */
+.quick-info {
+  margin-bottom: 2em;
+  padding: 1em;
+  background: #f9f9f9;
+  border-left: 4px solid rgb(169, 61, 39);
+  border-radius: 4px;
+  text-align: center; /* centered quick-access for mobile */
+}
+
+/* Mobile quick-access */
+.mobile.quick-access {
+  display: flex;
+  flex-direction: column;  
+  justify-content: center; 
+  align-items: center;     
+  height: 30vh;            
+  text-align: center;
+  padding: 1em;
+}
+
+
+/* Visit-us section */
+.visit-us {
+  text-align: center;
+}
+
+.visit-map {
+  width: 100%;     
+  height: 300px;   
+  border: 0;
+  align-items: center
+}
+
+/* ========== FOOTER ========== */
+footer {
+  background: #000; /* force black */
+  color: #fff;
+  padding: 2em 1em;
+  margin-top: 2em;
+  text-align: center;
+}
+
+.footer-contact {
+  display: flex;
+  justify-content: center;
+  gap: 2em;
+  margin-bottom: 1em;
+}
+
+.footer-contact h3 {
+  margin-bottom: 0.3em;
+  color: #fff;
+}
+
+.footer-contact a {
+  color: #c76d5b;
+}
+
+footer p {
+  margin-top: 1em;
+  font-size: 0.9em;
+}
+
+/* ========== BUTTON ========== */
+.btn {
+  display: block;        
+  padding: 0.7em 1.2em;
+  background: rgb(169, 61, 39);
+  color: #fff;
+  border-radius: 4px;
+  width: fit-content;
+  margin: 0.5em auto;    
+  text-align: center;
+}
+
+
+.btn:hover {
+  background: #d7b6af;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* Mobile */
+@media (max-width: 600px) {
+  .main-nav {
+    padding: 1em;
+    text-align: center;
+  }
+
+  .main-nav ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  .main-nav li {
+    display: block;
+    background: #000;         
+    margin: 0.2em 0;           
+    border-bottom: 1px solid #fff;  
+  }
+
+  .main-nav li:last-child {
+    border-bottom: none;       
+  }
+
+  .main-nav a { 
+    display: block; 
+    color: #fff; 
+    padding: 0.8em 1em; 
+    text-decoration: none; 
+    font-weight: 600; 
+  }
+
+  .main-nav a:hover {
+  background: #000;          
+  color: #c76d5b;            
+  }
+
+  .footer-contact {
+    flex-direction: column;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .founder-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+    align-items: center;
+  }
+
+  .values-photo img,
+.founder-photo img {
+  width: 150%;   
+  max-width: 300px;
+  margin: 0 auto 1em;
+  border-radius: 8px;
+}
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .main-nav {
+    padding: 1em;
+    text-align: center;
+  }
+
+  .main-nav ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  .main-nav li {
+    display: block;
+    background: #000;          
+    margin: 0.2em 0;           
+    border-bottom: 1px solid #fff; 
+  }
+
+  .main-nav li:last-child {
+    border-bottom: none;       
+  }
+
+  .main-nav a {
+    display: block;
+    color: #fff;               
+    padding: 0.8em 1em;
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .main-nav a:hover {
+    background: #000;          
+    color: #c76d5b;            
+  }
+
+  .founder-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .map-container {
+    margin-top: 1em;
+
+}
+
+@media print {
+  header, footer, .btn {
+    display: none; 
+  }
+  body {
+    font-size: 12pt;
+    color: #000;
+  }
+}
+
+@media (min-width: 1025px) {
+  /* desktop styles  */
+  .map-container {
+    margin-top: 1em;
+
+}
